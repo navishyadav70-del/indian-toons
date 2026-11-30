@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>INDIAN TOONS | Anime & Cartoons</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>INDIAN TOONS</h1>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#anime">Anime</a>
+        <a href="#cartoons">Cartoons</a>
+        <a href="#movies">Movies</a>
+        <a href="#premium">Premium</a>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <h2>YOUR WORLD OF CARTOONS & ANIME</h2>
+
+    <p>Watch. Explore. Enjoy.</p>
+
+    <a href="#anime" class="btn">Explore Now</a>
+    <input type="text" id="searchInput" placeholder="Search Anime or Cartoons...">
+
+</section>
+
+
+<section class="content" id="anime">
+
+    <h2>🔥 Popular Anime</h2>
+
+    <div class="movies">
+
+        <div class="movie">
+ <img src="images/anime 3.webp" alt="Anime 3">
+            <h3>Anime Collection 1</h3>
+            <p>Hindi | FREE</p>
+        </div>
+
+        <div class="movie">
+<img src="images/anime 1.webp" alt="Anime 1">
+            <h3>Anime Collection 2</h3>
+            <p>English | PREMIUM</p>
+        </div>
+
+        <div class="movie">
+<img src="images/anime 2.jfif" alt="Anime 2">
+            <h3>Anime Collection 3</h3>
+            <p>Hindi | FREE</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section class="content" id="cartoons">
+
+    <h2>🎨 Popular Cartoons</h2>
+
+    <div class="movies">
+
+        <div class="movie">
+  <img src="images/cartoon 2.jpg" alt="Cartoon 2">
+            <h3>Cartoon Collection 1</h3>
+            <p>Hindi | FREE</p>
+        </div>
+
+        <div class="movie">
+     <img src="images/cartoon 1.jpg" alt="Cartoon 1">
+            <h3>Cartoon Collection 2</h3>
+            <p>English | PREMIUM</p>
+        </div>
+
+        <div class="movie">
+<img src="images/cartoon 3.jfif" alt="Cartoon 3">
+            <h3>Cartoon Collection 3</h3>
+            <p>Hindi | FREE</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="content" id="movies">
+    <h2>Animated Movies</h2>
+    <div class="movies">
+
+    <div class="movie">
+      <img src="images/movie 1.jfif" alt="Movie 1">
+        <h3>Animated Movie 1</h3>
+        <p>Hindi | FREE</p>
+    </div>
+
+    <div class="movie">
+    <img src="images/movie 2.jfif" alt="Movie 2">
+        <h3>Animated Movie 2</h3>
+        <p>English | FREE</p>
+    </div>
+
+    <div class="movie">
+    <img src="images/movie 3.jfif" alt="Movie 3">
+        <h3>Animated Movie 3</h3>
+        <p>Hindi | PREMIUM</p>
+    </div>
+
+</div>
+</section>
+
+<section class="content" id="premium">
+    <h2>Premium Collection</h2>
+    <p>Discover our premium entertainment collection.</p>
+    <div class="movies">
+
+    <div class="movie">
+        <img src="images/anime 1.webp" alt="Premium Anime">
+        <h3>Premium Anime</h3>
+        <p>Hindi | PREMIUM</p>
+    </div>
+
+    <div class="movie">
+        <img src="images/anime 2.jfif" alt="Premium Collection">
+        <h3>Premium Collection</h3>
+        <p>English | PREMIUM</p>
+    </div>
+
+</div>
+
+<div class="pricing-title">
+    <h2>Choose Your Premium Plan</h2>
+    <p>Unlock the ultimate entertainment experience!</p>
+</div>
+
+<div class="pricing-container">
+
+    <div class="plan-card">
+        <h3>FREE</h3>
+        <h2>₹0 <span>/ forever</span></h2>
+        <p>✔ Free Episodes</p>
+        <p>✔ Hindi & English</p>
+        <p>✔ Limited Collection</p>
+        <button class="plan-btn">Current Plan</button>
+    </div>
+
+    <div class="plan-card">
+        <h3>MONTHLY</h3>
+        <h2>₹99 <span>/ month</span></h2>
+        <p>✔ All Premium Episodes</p>
+        <p>✔ Hindi & English</p>
+        <p>✔ Premium Movies</p>
+        <button class="plan-btn">Subscribe Now</button>
+    </div>
+
+    <div class="plan-card featured">
+        <div class="popular-tag">BEST VALUE</div>
+        <h3>YEARLY</h3>
+        <h2>₹499 <span>/ year</span></h2>
+        <p>✔ Everything in Monthly</p>
+        <p>✔ Exclusive Collection</p>
+        <p>✔ Full Year Access</p>
+        <button class="plan-btn">Get Premium</button>
+    </div>
+
+</div>
+</section>
+
+<footer>
+    <h2>INDIAN TOONS</h2>
+    <p>Your World of Cartoons & Anime</p>
+    <p>© 2026 Indian Toons</p>
+</footer>
+<script>
+const searchInput = document.getElementById("searchInput");
+
+searchInput.addEventListener("input", function() {
+    let searchValue = searchInput.value.toLowerCase();
+
+    document.querySelectorAll(".movie").forEach(function(movie) {
+        let title = movie.innerText.toLowerCase();
+
+        movie.style.display = title.includes(searchValue) ? "block" : "none";
+    });
+});
+</script>
+</body>
+</html>
+

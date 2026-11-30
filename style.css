@@ -1,0 +1,457 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080b16;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #111629;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h1 {
+    color: #a78bfa;
+    font-size: 27px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+.hero {
+    min-height: 330px;
+    padding: 90px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #312e81, #080b16);
+}
+
+.hero h2 {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #cbd5e1;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #8b5cf6;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 7px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #6d28d9;
+}
+
+.content {
+    padding: 35px 5%;
+}
+
+.content h2 {
+    margin-bottom: 20px;
+}
+
+footer {
+    background: #111629;
+    padding: 30px;
+    text-align: center;
+    color: #aaa;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+}
+
+.movies {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 22px;
+    margin-top: 20px;
+}
+
+.movie {
+    background: #151b30;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    border: 1px solid #27304a;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+ 
+
+.movie:hover {
+    transform: translateY(-7px);
+}
+
+.movie img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.movie h3 {
+    padding: 12px 10px 5px;
+    font-size: 16px;
+}
+
+.movie p {
+    padding: 5px 10px 15px;
+    color: #a78bfa;
+    font-size: 13px;
+}
+
+/* Movie Card Improvements */
+
+.movie {
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.movie:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 10px 25px rgba(139, 92, 246, 0.25);
+}
+
+.movie img {
+    transition: transform 0.4s ease;
+}
+
+.movie:hover img {
+    transform: scale(1.05);
+}
+#searchInput {
+    padding: 14px 20px;
+    width: 280px;
+    border: 2px solid #8b5cf6;
+    border-radius: 10px;
+    background: #15152b;
+    color: white;
+    font-size: 15px;
+    outline: none;
+    margin-left: 10px;
+}
+
+#searchInput:focus {
+    border-color: #c084fc;
+    box-shadow: 0 0 10px #8b5cf6;
+}
+
+/* PREMIUM PRICING SECTION */
+
+.pricing-title {
+    text-align: center;
+    margin: 45px 0 30px;
+}
+
+.pricing-title h2 {
+    font-size: 32px;
+    color: #c084fc;
+    margin-bottom: 12px;
+}
+
+.pricing-title p {
+    color: #b8b8c9;
+    font-size: 16px;
+}
+
+.pricing-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 35px auto;
+}
+
+.plan-card {
+    background: linear-gradient(145deg, #191932, #101020);
+    border: 1px solid #39305f;
+    border-radius: 18px;
+    padding: 30px 25px;
+    width: 280px;
+    text-align: center;
+    position: relative;
+    transition: 0.3s;
+}
+
+.plan-card:hover {
+    transform: translateY(-8px);
+    border-color: #a855f7;
+    box-shadow: 0 10px 30px #8b5cf633;
+}
+
+.plan-card h3 {
+    color: #c084fc;
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.plan-card h2 {
+    color: white;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.plan-card h2 span {
+    font-size: 13px;
+    color: #aaa;
+}
+
+.plan-card p {
+    color: #ddd;
+    margin: 17px 0;
+    text-align: left;
+}
+
+.plan-btn {
+    background: linear-gradient(90deg, #7c3aed, #a855f7);
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 13px 20px;
+    width: 100%;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.plan-btn:hover {
+    background: #9333ea;
+}
+
+.featured {
+    border: 2px solid #a855f7;
+    transform: scale(1.04);
+}
+
+.popular-tag {
+    background: #9333ea;
+    color: white;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 18px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .movies {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .content {
+        padding: 30px 15px;
+    }
+
+    #searchInput {
+        max-width: 90%;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .movies {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* PREMIUM PRICING SECTION */
+
+.pricing-title {
+    text-align: center;
+    font-size: 36px;
+    color: #c084fc;
+    margin: 35px 0 12px;
+}
+
+.pricing-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 28px;
+    padding: 35px 20px 60px;
+}
+
+.plan-card {
+    background: linear-gradient(145deg, #1c1935, #100f20);
+    border: 1px solid #39305c;
+    border-radius: 22px;
+    padding: 32px 28px;
+    width: 300px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.plan-card:hover {
+    transform: translateY(-10px);
+    border-color: #a855f7;
+    box-shadow: 0 12px 30px rgba(168, 85, 247, 0.25);
+}
+
+.plan-card h3 {
+    color: #c084fc;
+    font-size: 25px;
+    margin-bottom: 22px;
+}
+
+.plan-card h2 {
+    font-size: 34px;
+    margin-bottom: 25px;
+    color: white;
+}
+
+.plan-card p {
+    margin: 20px 0;
+    font-size: 16px;
+    text-align: left;
+    color: #e5e5e5;
+}
+
+.plan-card.featured {
+    border: 2px solid #a855f7;
+    transform: scale(1.04);
+}
+
+.plan-card.featured:hover {
+    transform: scale(1.07);
+}
+
+.popular-tag {
+    display: inline-block;
+    background: linear-gradient(90deg, #9333ea, #c026d3);
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.plan-btn {
+    width: 100%;
+    padding: 14px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #7c3aed, #c084fc);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.plan-btn:hover {
+    background: linear-gradient(90deg, #9333ea, #e879f9);
+    transform: scale(1.03);
+}
+
+@media (max-width: 700px) {
+    .pricing-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .plan-card {
+        width: 100%;
+        max-width: 340px;
+    }
+
+    .plan-card.featured {
+        transform: none;
+    }
+}
+
+/* PREMIUM GLOW EFFECT */
+
+.plan-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.plan-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #c084fc,
+        #ffffff,
+        #c084fc
+    );
+    transition: 0.6s;
+}
+
+.plan-card:hover::before {
+    left: 100%;
+}
+
+.plan-card h3 {
+    letter-spacing: 1px;
+}
+
+.plan-card h2 {
+    text-shadow: 0 0 15px rgba(192, 132, 252, 0.3);
+}
+
+.plan-btn {
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    box-shadow: 0 5px 18px rgba(168, 85, 247, 0.2);
+}
